@@ -1,0 +1,104 @@
+{
+  "Comment": "Assessment workflow with coding and aptitude challenges",
+  "StartAt": "TriggerState",
+  "States": {
+    "TriggerState": {
+      "Type": "Pass",
+      "Comment": "Initial trigger - Request Started",
+      "Result": {
+        "requestId": "$.requestId",
+        "timestamp": "$.timestamp",
+        "status": "started"
+      },
+      "Next": "CodingChallenge"
+    },
+    "CodingChallenge": {
+      "Type": "Task",
+      "Comment": "Execute coding challenge assessment",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {
+        "FunctionName": "coding-challenge-function",
+        "Payload": {
+          "requestId.$": "$.requestId",
+          "challengeType": "coding",
+          "input.$": "$"
+        }
+      },
+      "ResultPath": "$.codingResult",
+      "TimeoutSeconds": 300,
+      "Retry": [
+        {
+          "ErrorEquals": ["Lambda.ServiceException", "Lambda.AWSLambdaException"],
+          "IntervalSeconds": 2,
+          "MaxAttempts": 3,
+          "BackoffRate": 2.0
+        }
+      ],
+      "Catch": [
+        {
+          "ErrorEquals": ["States.ALL"],
+          "Next": "HandleError",
+          "ResultPath": "$.error"
+        }
+      ],
+      "Next": "AptitudeChallenge"
+    },
+    "AptitudeChallenge": {
+      "Type": "Task",
+      "Comment": "Execute aptitude challenge assessment",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {
+        "FunctionName": "aptitude-challenge-function",
+        "Payload": {
+          "requestId.$": "$.requestId",
+          "challengeType": "aptitude",
+          "codingResult.$": "$.codingResult",
+          "input.$": "$"
+        }
+      },
+      "ResultPath": "$.aptitudeResult",
+      "TimeoutSeconds": 300,
+      "Retry": [
+        {
+          "ErrorEquals": ["Lambda.ServiceException", "Lambda.AWSLambdaException"],
+          "IntervalSeconds": 2,
+          "MaxAttempts": 3,
+          "BackoffRate": 2.0
+        }
+      ],
+      "Catch": [
+        {
+          "ErrorEquals": ["States.ALL"],
+          "Next": "HandleError",
+          "ResultPath": "$.error"
+        }
+      ],
+      "Next": "CompleteAssessment"
+    },
+    "CompleteAssessment": {
+      "Type": "Pass",
+      "Comment": "Final state - combine results and complete assessment",
+      "Parameters": {
+        "requestId.$": "$.requestId",
+        "status": "completed",
+        "completedAt.$": "$$.State.EnteredTime",
+        "results": {
+          "coding.$": "$.codingResult",
+          "aptitude.$": "$.aptitudeResult"
+        }
+      },
+      "End": true
+    },
+    "HandleError": {
+      "Type": "Pass",
+      "Comment": "Error handling state",
+      "Parameters": {
+        "requestId.$": "$.requestId",
+        "status": "failed",
+        "error.$": "$.error",
+        "failedAt.$": "$$.State.EnteredTime"
+      },
+      "End": true
+    }
+  }
+}

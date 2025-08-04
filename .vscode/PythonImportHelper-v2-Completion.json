@@ -1,0 +1,1372 @@
+[
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "pformat",
+        "importPath": "pprint",
+        "description": "pprint",
+        "isExtraImport": true,
+        "detail": "pprint",
+        "documentation": {}
+    },
+    {
+        "label": "jmespath",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "jmespath",
+        "description": "jmespath",
+        "detail": "jmespath",
+        "documentation": {}
+    },
+    {
+        "label": "exceptions",
+        "importPath": "jmespath",
+        "description": "jmespath",
+        "isExtraImport": true,
+        "detail": "jmespath",
+        "documentation": {}
+    },
+    {
+        "label": "boto3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "boto3",
+        "description": "boto3",
+        "detail": "boto3",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "traceback",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "traceback",
+        "description": "traceback",
+        "detail": "traceback",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "env.bin.jp",
+        "description": "env.bin.jp",
+        "peekOfCode": "def main():\n    parser = argparse.ArgumentParser()\n    parser.add_argument('expression')\n    parser.add_argument('-f', '--filename',\n                        help=('The filename containing the input data.  '\n                              'If a filename is not given then data is '\n                              'read from stdin.'))\n    parser.add_argument('--ast', action='store_true',\n                        help=('Pretty print the AST, do not search the data.'))\n    args = parser.parse_args()",
+        "detail": "env.bin.jp",
+        "documentation": {}
+    },
+    {
+        "label": "Colors",
+        "kind": 6,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "class Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'\n    BOLD = '\\033[1m'\n    END = '\\033[0m'\n# Status indicators with colored dots and blinking\nSTATUS_INDICATORS = {",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "DynamicWorkflowGenerator",
+        "kind": 6,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "class DynamicWorkflowGenerator:\n    \"\"\"Generate AWS Step Function definition from ANY WorkflowBuilder node\"\"\"\n    def __init__(self):\n        # Lambda function mappings for ALL your node types\n        self.node_lambda_functions = {\n            'Trigger': None,  # Pass state\n            'trigger': None,  # Pass state\n            'Screening AI Call': 'screening-ai-call-function',\n            'Skill Assessment': 'skill-assessment-function', \n            'Coding Challenge': 'coding-challenge-function',",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleLambdaTracer",
+        "kind": 6,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "class SimpleLambdaTracer:\n    def __init__(self):\n        self.logs_client = boto3.client('logs', region_name=REGION_NAME)\n        self.lambda_status = {}\n        self.blink_state = False\n    def get_lambda_logs(self, function_name, minutes_back=1):\n        \"\"\"Get recent Lambda logs\"\"\"\n        log_group = f\"/aws/lambda/{function_name}\"\n        end_time = datetime.now(timezone.utc)\n        start_time = end_time - timedelta(minutes=minutes_back)",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "StepFunctionExecutor",
+        "kind": 6,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "class StepFunctionExecutor:\n    def __init__(self, region_name: str = REGION_NAME):\n        \"\"\"Initialize Step Function executor\"\"\"\n        print(f\"[DEBUG] Initializing Step Function executor for region: {region_name}\")\n        self.region_name = region_name\n        self.stepfunctions_client = boto3.client('stepfunctions', region_name=region_name)\n        self.iam_client = boto3.client('iam', region_name=region_name)\n        self.lambda_tracer = SimpleLambdaTracer()\n        self.blink_counter = 0\n        self.dynamic_state_mapping = {}",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "create_input_data",
+        "kind": 2,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "def create_input_data() -> Dict[str, Any]:\n    \"\"\"Create sample input data with all required fields\"\"\"\n    return {\n        \"requestId\": str(uuid.uuid4()),\n        \"timestamp\": datetime.now().isoformat(),\n        \"candidateId\": \"candidate-123\",\n        \"assessmentType\": \"full\",\n        \"metadata\": {\n            \"source\": \"recruitment-portal\",\n            \"priority\": \"normal\"",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "print_results",
+        "kind": 2,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "def print_results(result: Dict[str, Any]):\n    \"\"\"Print execution results\"\"\"\n    print(f\"\\n{Colors.BOLD}📊 EXECUTION RESULTS{Colors.END}\")\n    print(\"=\"*50)\n    status_dot = STATUS_INDICATORS.get(result['status'], f'{Colors.WHITE}●{Colors.END}')\n    print(f\"{status_dot} Status: {result['status']}\")\n    print(f\"🕐 Duration: {result['startDate']} → {result.get('stopDate', 'N/A')}\")\n    if result['status'] == 'SUCCEEDED':\n        print(f\"\\n{Colors.GREEN}●{Colors.END} Output:\")\n        print(json.dumps(result.get('output', {}), indent=2))",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "print_history",
+        "kind": 2,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "def print_history(events: list, num_events: int = 10):\n    \"\"\"Print execution history\"\"\"\n    print(f\"\\n{Colors.BOLD}📜 EXECUTION HISTORY{Colors.END}\")\n    print(\"=\"*50)\n    for event in events[-num_events:]:\n        timestamp = event['timestamp'].strftime(\"%H:%M:%S\")\n        event_type = event['type']\n        # Simple colored dots\n        if 'Succeeded' in event_type:\n            dot = f\"{Colors.GREEN}●{Colors.END}\"",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "execute_dynamic_workflow",
+        "kind": 2,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "def execute_dynamic_workflow(nodes_json_file: str) -> bool:\n    \"\"\"Execute workflow from WorkflowBuilder node JSON\"\"\"\n    try:\n        # Step 1: Load nodes JSON\n        print(f\"[DEBUG] Loading WorkflowBuilder JSON: {nodes_json_file}\")\n        with open(nodes_json_file, 'r') as f:\n            nodes_data = json.load(f)\n        print(f\"[DEBUG] Loaded {len(nodes_data.get('nodes', []))} nodes\")\n        # Step 2: Generate Step Function definition\n        generator = DynamicWorkflowGenerator()",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "def main():\n    \"\"\"Main entry point\"\"\"\n    print(f\"{Colors.BOLD}🚀 WORKFLOWBUILDER TO AWS STEP FUNCTIONS{Colors.END}\")\n    print(\"=\"*65)\n    # Parse arguments\n    json_file = JSON_FILE\n    for arg in sys.argv[1:]:\n        if not arg.startswith(\"--\"):\n            json_file = arg\n    print(f\"[DEBUG] WorkflowBuilder JSON file: {json_file}\")",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "REGION_NAME",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "REGION_NAME = 'ap-south-1'\nSTATE_MACHINE_NAME = \"assessment-workflow\"\nROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "STATE_MACHINE_NAME",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "STATE_MACHINE_NAME = \"assessment-workflow\"\nROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "ROLE_ARN",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "ROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_WAIT_TIME",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "MAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "POLL_INTERVAL",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "POLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'\n    BOLD = '\\033[1m'",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "JSON_FILE",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "JSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'\n    BOLD = '\\033[1m'\n    END = '\\033[0m'",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "STATUS_INDICATORS",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "STATUS_INDICATORS = {\n    'RUNNING': f'{Colors.BLUE}●{Colors.END}',\n    'SUCCEEDED': f'{Colors.GREEN}●{Colors.END}',\n    'FAILED': f'{Colors.RED}●{Colors.END}',\n    'TIMED_OUT': f'{Colors.YELLOW}●{Colors.END}',\n    'ABORTED': f'{Colors.RED}●{Colors.END}'\n}\n# Blinking indicators for running states\nBLINK_INDICATORS = {\n    'ON': f'{Colors.BLUE}●{Colors.END}',",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "BLINK_INDICATORS",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "BLINK_INDICATORS = {\n    'ON': f'{Colors.BLUE}●{Colors.END}',\n    'OFF': f'{Colors.WHITE}○{Colors.END}'\n}\n# All node type indicators from your WorkflowBuilder\nSTATE_INDICATORS = {\n    'Trigger': '🚀',\n    'trigger': '🚀',\n    'Screening AI Call': '📞',\n    'ScreeningAICall': '📞',",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "STATE_INDICATORS",
+        "kind": 5,
+        "importPath": "single in all file.step copy",
+        "description": "single in all file.step copy",
+        "peekOfCode": "STATE_INDICATORS = {\n    'Trigger': '🚀',\n    'trigger': '🚀',\n    'Screening AI Call': '📞',\n    'ScreeningAICall': '📞',\n    'Skill Assessment': '📋',\n    'SkillAssessment': '📋',\n    'Coding Challenge': '💻',\n    'CodingChallenge': '💻',\n    'Aptitude Challenge': '🧠',",
+        "detail": "single in all file.step copy",
+        "documentation": {}
+    },
+    {
+        "label": "Colors",
+        "kind": 6,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "class Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'\n    BOLD = '\\033[1m'\n    END = '\\033[0m'\n# Status indicators with colored dots and blinking\nSTATUS_INDICATORS = {",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "DynamicWorkflowGenerator",
+        "kind": 6,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "class DynamicWorkflowGenerator:\n    \"\"\"Generate AWS Step Function definition from ANY WorkflowBuilder node\"\"\"\n    def __init__(self):\n        # Lambda function mappings for ALL your node types\n        self.node_lambda_functions = {\n            'Trigger': None,  # Pass state\n            'trigger': None,  # Pass state\n            'Screening AI Call': 'screening-ai-call-function',\n            'Skill Assessment': 'skill-assessment-function', \n            'Coding Challenge': 'coding-challenge-function',",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleLambdaTracer",
+        "kind": 6,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "class SimpleLambdaTracer:\n    def __init__(self):\n        self.logs_client = boto3.client('logs', region_name=REGION_NAME)\n        self.lambda_status = {}\n        self.blink_state = False\n    def get_lambda_logs(self, function_name, minutes_back=1):\n        \"\"\"Get recent Lambda logs\"\"\"\n        log_group = f\"/aws/lambda/{function_name}\"\n        end_time = datetime.now(timezone.utc)\n        start_time = end_time - timedelta(minutes=minutes_back)",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "StepFunctionExecutor",
+        "kind": 6,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "class StepFunctionExecutor:\n    def __init__(self, region_name: str = REGION_NAME):\n        \"\"\"Initialize Step Function executor\"\"\"\n        print(f\"[DEBUG] Initializing Step Function executor for region: {region_name}\")\n        self.region_name = region_name\n        self.stepfunctions_client = boto3.client('stepfunctions', region_name=region_name)\n        self.iam_client = boto3.client('iam', region_name=region_name)\n        self.lambda_tracer = SimpleLambdaTracer()\n        self.blink_counter = 0\n        self.dynamic_state_mapping = {}",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "create_input_data",
+        "kind": 2,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "def create_input_data() -> Dict[str, Any]:\n    \"\"\"Create sample input data with all required fields\"\"\"\n    return {\n        \"requestId\": str(uuid.uuid4()),\n        \"timestamp\": datetime.now().isoformat(),\n        \"candidateId\": \"candidate-123\",\n        \"assessmentType\": \"full\",\n        \"metadata\": {\n            \"source\": \"recruitment-portal\",\n            \"priority\": \"normal\"",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "print_results",
+        "kind": 2,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "def print_results(result: Dict[str, Any]):\n    \"\"\"Print execution results\"\"\"\n    print(f\"\\n{Colors.BOLD}📊 EXECUTION RESULTS{Colors.END}\")\n    print(\"=\"*50)\n    status_dot = STATUS_INDICATORS.get(result['status'], f'{Colors.WHITE}●{Colors.END}')\n    print(f\"{status_dot} Status: {result['status']}\")\n    print(f\"🕐 Duration: {result['startDate']} → {result.get('stopDate', 'N/A')}\")\n    if result['status'] == 'SUCCEEDED':\n        print(f\"\\n{Colors.GREEN}●{Colors.END} Output:\")\n        print(json.dumps(result.get('output', {}), indent=2))",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "print_history",
+        "kind": 2,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "def print_history(events: list, num_events: int = 10):\n    \"\"\"Print execution history\"\"\"\n    print(f\"\\n{Colors.BOLD}📜 EXECUTION HISTORY{Colors.END}\")\n    print(\"=\"*50)\n    for event in events[-num_events:]:\n        timestamp = event['timestamp'].strftime(\"%H:%M:%S\")\n        event_type = event['type']\n        # Simple colored dots\n        if 'Succeeded' in event_type:\n            dot = f\"{Colors.GREEN}●{Colors.END}\"",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "execute_dynamic_workflow",
+        "kind": 2,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "def execute_dynamic_workflow(nodes_json_file: str) -> bool:\n    \"\"\"Execute workflow from WorkflowBuilder node JSON\"\"\"\n    try:\n        # Step 1: Load nodes JSON\n        print(f\"[DEBUG] Loading WorkflowBuilder JSON: {nodes_json_file}\")\n        with open(nodes_json_file, 'r') as f:\n            nodes_data = json.load(f)\n        print(f\"[DEBUG] Loaded {len(nodes_data.get('nodes', []))} nodes\")\n        # Step 2: Generate Step Function definition\n        generator = DynamicWorkflowGenerator()",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "def main():\n    \"\"\"Main entry point\"\"\"\n    print(f\"{Colors.BOLD}🚀 WORKFLOWBUILDER TO AWS STEP FUNCTIONS{Colors.END}\")\n    print(\"=\"*65)\n    # Parse arguments\n    json_file = JSON_FILE\n    for arg in sys.argv[1:]:\n        if not arg.startswith(\"--\"):\n            json_file = arg\n    print(f\"[DEBUG] WorkflowBuilder JSON file: {json_file}\")",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "REGION_NAME",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "REGION_NAME = 'ap-south-1'\nSTATE_MACHINE_NAME = \"assessment-workflow\"\nROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "STATE_MACHINE_NAME",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "STATE_MACHINE_NAME = \"assessment-workflow\"\nROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "ROLE_ARN",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "ROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_WAIT_TIME",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "MAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "POLL_INTERVAL",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "POLL_INTERVAL = 2\nJSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'\n    BOLD = '\\033[1m'",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "JSON_FILE",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "JSON_FILE = \"workflow.json\"\n# Color codes for terminal output\nclass Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'\n    BOLD = '\\033[1m'\n    END = '\\033[0m'",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "STATUS_INDICATORS",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "STATUS_INDICATORS = {\n    'RUNNING': f'{Colors.BLUE}●{Colors.END}',\n    'SUCCEEDED': f'{Colors.GREEN}●{Colors.END}',\n    'FAILED': f'{Colors.RED}●{Colors.END}',\n    'TIMED_OUT': f'{Colors.YELLOW}●{Colors.END}',\n    'ABORTED': f'{Colors.RED}●{Colors.END}'\n}\n# Blinking indicators for running states\nBLINK_INDICATORS = {\n    'ON': f'{Colors.BLUE}●{Colors.END}',",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "BLINK_INDICATORS",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "BLINK_INDICATORS = {\n    'ON': f'{Colors.BLUE}●{Colors.END}',\n    'OFF': f'{Colors.WHITE}○{Colors.END}'\n}\n# All node type indicators from your WorkflowBuilder\nSTATE_INDICATORS = {\n    'Trigger': '🚀',\n    'trigger': '🚀',\n    'Screening AI Call': '📞',\n    'ScreeningAICall': '📞',",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "STATE_INDICATORS",
+        "kind": 5,
+        "importPath": "single in all file.step",
+        "description": "single in all file.step",
+        "peekOfCode": "STATE_INDICATORS = {\n    'Trigger': '🚀',\n    'trigger': '🚀',\n    'Screening AI Call': '📞',\n    'ScreeningAICall': '📞',\n    'Skill Assessment': '📋',\n    'SkillAssessment': '📋',\n    'Coding Challenge': '💻',\n    'CodingChallenge': '💻',\n    'Aptitude Challenge': '🧠',",
+        "detail": "single in all file.step",
+        "documentation": {}
+    },
+    {
+        "label": "StepFunctionExecutor",
+        "kind": 6,
+        "importPath": "workflow_executor.executors.stepfunction_executor",
+        "description": "workflow_executor.executors.stepfunction_executor",
+        "peekOfCode": "class StepFunctionExecutor:\n    \"\"\"Execute and monitor AWS Step Functions.\"\"\"\n    def __init__(self, region_name: str = REGION_NAME):\n        print(f\"[DEBUG] Initializing Step Function executor for region: {region_name}\")\n        self.region_name = region_name\n        self.stepfunctions_client = boto3.client('stepfunctions', region_name=region_name)\n        self.iam_client = boto3.client('iam', region_name=region_name)\n        self.lambda_tracer = SimpleLambdaTracer()\n        self.blink_counter = 0\n        self.dynamic_state_mapping = {}",
+        "detail": "workflow_executor.executors.stepfunction_executor",
+        "documentation": {}
+    },
+    {
+        "label": "DynamicWorkflowGenerator",
+        "kind": 6,
+        "importPath": "workflow_executor.generators.workflow_generator",
+        "description": "workflow_executor.generators.workflow_generator",
+        "peekOfCode": "class DynamicWorkflowGenerator:\n    \"\"\"Generate AWS Step Function definition from ANY WorkflowBuilder node.\"\"\"\n    def __init__(self):\n        self.node_lambda_functions = NODE_LAMBDA_FUNCTIONS\n    def generate_workflow_from_nodes(self, nodes_json: Dict[str, Any]) -> Dict[str, Any]:\n        \"\"\"Convert WorkflowBuilder JSON to AWS Step Function definition.\"\"\"\n        print(f\"[DEBUG] Generating workflow from {len(nodes_json.get('nodes', []))} nodes\")\n        workflow_def = WorkflowDefinition.from_dict(nodes_json)\n        if not workflow_def.nodes:\n            raise ValueError(\"No nodes found in the workflow\")",
+        "detail": "workflow_executor.generators.workflow_generator",
+        "documentation": {}
+    },
+    {
+        "label": "WorkflowNode",
+        "kind": 6,
+        "importPath": "workflow_executor.models.workflow_models",
+        "description": "workflow_executor.models.workflow_models",
+        "peekOfCode": "class WorkflowNode:\n    \"\"\"Represents a single workflow node.\"\"\"\n    id: str\n    type: str\n    data: Dict[str, Any]\n    @classmethod\n    def from_dict(cls, data: Dict[str, Any]) -> 'WorkflowNode':\n        return cls(\n            id=data.get('id', ''),\n            type=data.get('type', ''),",
+        "detail": "workflow_executor.models.workflow_models",
+        "documentation": {}
+    },
+    {
+        "label": "WorkflowConnection",
+        "kind": 6,
+        "importPath": "workflow_executor.models.workflow_models",
+        "description": "workflow_executor.models.workflow_models",
+        "peekOfCode": "class WorkflowConnection:\n    \"\"\"Represents a connection between nodes.\"\"\"\n    source: str\n    target: str\n    @classmethod\n    def from_dict(cls, data: Dict[str, Any]) -> 'WorkflowConnection':\n        return cls(\n            source=data.get('source', ''),\n            target=data.get('target', '')\n        )",
+        "detail": "workflow_executor.models.workflow_models",
+        "documentation": {}
+    },
+    {
+        "label": "WorkflowDefinition",
+        "kind": 6,
+        "importPath": "workflow_executor.models.workflow_models",
+        "description": "workflow_executor.models.workflow_models",
+        "peekOfCode": "class WorkflowDefinition:\n    \"\"\"Represents the complete workflow definition.\"\"\"\n    nodes: List[WorkflowNode]\n    connections: List[WorkflowConnection]\n    @classmethod\n    def from_dict(cls, data: Dict[str, Any]) -> 'WorkflowDefinition':\n        nodes = [WorkflowNode.from_dict(node) for node in data.get('nodes', [])]\n        connections = [WorkflowConnection.from_dict(conn) for conn in data.get('connections', [])]\n        return cls(nodes=nodes, connections=connections)",
+        "detail": "workflow_executor.models.workflow_models",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleLambdaTracer",
+        "kind": 6,
+        "importPath": "workflow_executor.monitors.lambda_tracer",
+        "description": "workflow_executor.monitors.lambda_tracer",
+        "peekOfCode": "class SimpleLambdaTracer:\n    \"\"\"Monitor Lambda function execution and logs.\"\"\"\n    def __init__(self):\n        self.logs_client = boto3.client('logs', region_name=REGION_NAME)\n        self.lambda_status = {}\n        self.blink_state = False\n    def get_lambda_logs(self, function_name: str, minutes_back: int = 1) -> List[Dict[str, Any]]:\n        \"\"\"Get recent Lambda logs.\"\"\"\n        log_group = f\"/aws/lambda/{function_name}\"\n        end_time = datetime.now(timezone.utc)",
+        "detail": "workflow_executor.monitors.lambda_tracer",
+        "documentation": {}
+    },
+    {
+        "label": "Colors",
+        "kind": 6,
+        "importPath": "workflow_executor.utils.colors",
+        "description": "workflow_executor.utils.colors",
+        "peekOfCode": "class Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'\n    BOLD = '\\033[1m'\n    END = '\\033[0m'\n# Status indicators with colored dots\nSTATUS_INDICATORS = {",
+        "detail": "workflow_executor.utils.colors",
+        "documentation": {}
+    },
+    {
+        "label": "STATUS_INDICATORS",
+        "kind": 5,
+        "importPath": "workflow_executor.utils.colors",
+        "description": "workflow_executor.utils.colors",
+        "peekOfCode": "STATUS_INDICATORS = {\n    'RUNNING': f'{Colors.BLUE}●{Colors.END}',\n    'SUCCEEDED': f'{Colors.GREEN}●{Colors.END}',\n    'FAILED': f'{Colors.RED}●{Colors.END}',\n    'TIMED_OUT': f'{Colors.YELLOW}●{Colors.END}',\n    'ABORTED': f'{Colors.RED}●{Colors.END}'\n}\n# Blinking indicators for running states\nBLINK_INDICATORS = {\n    'ON': f'{Colors.BLUE}●{Colors.END}',",
+        "detail": "workflow_executor.utils.colors",
+        "documentation": {}
+    },
+    {
+        "label": "BLINK_INDICATORS",
+        "kind": 5,
+        "importPath": "workflow_executor.utils.colors",
+        "description": "workflow_executor.utils.colors",
+        "peekOfCode": "BLINK_INDICATORS = {\n    'ON': f'{Colors.BLUE}●{Colors.END}',\n    'OFF': f'{Colors.WHITE}○{Colors.END}'\n}\n# Node type indicators\nSTATE_INDICATORS = {\n    'Trigger': '🚀',\n    'trigger': '🚀',\n    'Screening AI Call': '📞',\n    'ScreeningAICall': '📞',",
+        "detail": "workflow_executor.utils.colors",
+        "documentation": {}
+    },
+    {
+        "label": "STATE_INDICATORS",
+        "kind": 5,
+        "importPath": "workflow_executor.utils.colors",
+        "description": "workflow_executor.utils.colors",
+        "peekOfCode": "STATE_INDICATORS = {\n    'Trigger': '🚀',\n    'trigger': '🚀',\n    'Screening AI Call': '📞',\n    'ScreeningAICall': '📞',\n    'Skill Assessment': '📋',\n    'SkillAssessment': '📋',\n    'Coding Challenge': '💻',\n    'CodingChallenge': '💻',\n    'Aptitude Challenge': '🧠',",
+        "detail": "workflow_executor.utils.colors",
+        "documentation": {}
+    },
+    {
+        "label": "create_input_data",
+        "kind": 2,
+        "importPath": "workflow_executor.utils.helpers",
+        "description": "workflow_executor.utils.helpers",
+        "peekOfCode": "def create_input_data() -> Dict[str, Any]:\n    \"\"\"Create sample input data with all required fields.\"\"\"\n    return {\n        \"requestId\": str(uuid.uuid4()),\n        \"timestamp\": datetime.now().isoformat(),\n        \"candidateId\": \"candidate-123\",\n        \"assessmentType\": \"full\",\n        \"metadata\": {\n            \"source\": \"recruitment-portal\",\n            \"priority\": \"normal\"",
+        "detail": "workflow_executor.utils.helpers",
+        "documentation": {}
+    },
+    {
+        "label": "print_results",
+        "kind": 2,
+        "importPath": "workflow_executor.utils.helpers",
+        "description": "workflow_executor.utils.helpers",
+        "peekOfCode": "def print_results(result: Dict[str, Any]):\n    \"\"\"Print execution results.\"\"\"\n    print(f\"\\n{Colors.BOLD}📊 EXECUTION RESULTS{Colors.END}\")\n    print(\"=\"*50)\n    status_dot = STATUS_INDICATORS.get(result['status'], f'{Colors.WHITE}●{Colors.END}')\n    print(f\"{status_dot} Status: {result['status']}\")\n    print(f\"🕐 Duration: {result['startDate']} → {result.get('stopDate', 'N/A')}\")\n    if result['status'] == 'SUCCEEDED':\n        print(f\"\\n{Colors.GREEN}●{Colors.END} Output:\")\n        print(json.dumps(result.get('output', {}), indent=2))",
+        "detail": "workflow_executor.utils.helpers",
+        "documentation": {}
+    },
+    {
+        "label": "print_history",
+        "kind": 2,
+        "importPath": "workflow_executor.utils.helpers",
+        "description": "workflow_executor.utils.helpers",
+        "peekOfCode": "def print_history(events: list, num_events: int = 10):\n    \"\"\"Print execution history.\"\"\"\n    print(f\"\\n{Colors.BOLD}📜 EXECUTION HISTORY{Colors.END}\")\n    print(\"=\"*50)\n    for event in events[-num_events:]:\n        timestamp = event['timestamp'].strftime(\"%H:%M:%S\")\n        event_type = event['type']\n        # Simple colored dots\n        if 'Succeeded' in event_type:\n            dot = f\"{Colors.GREEN}●{Colors.END}\"",
+        "detail": "workflow_executor.utils.helpers",
+        "documentation": {}
+    },
+    {
+        "label": "REGION_NAME",
+        "kind": 5,
+        "importPath": "workflow_executor.config",
+        "description": "workflow_executor.config",
+        "peekOfCode": "REGION_NAME = 'ap-south-1'\nSTATE_MACHINE_NAME = \"assessment-workflow\"\nROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\n# Execution Settings\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state",
+        "detail": "workflow_executor.config",
+        "documentation": {}
+    },
+    {
+        "label": "STATE_MACHINE_NAME",
+        "kind": 5,
+        "importPath": "workflow_executor.config",
+        "description": "workflow_executor.config",
+        "peekOfCode": "STATE_MACHINE_NAME = \"assessment-workflow\"\nROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\n# Execution Settings\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state",
+        "detail": "workflow_executor.config",
+        "documentation": {}
+    },
+    {
+        "label": "ROLE_ARN",
+        "kind": 5,
+        "importPath": "workflow_executor.config",
+        "description": "workflow_executor.config",
+        "peekOfCode": "ROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\n# Execution Settings\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',",
+        "detail": "workflow_executor.config",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_WAIT_TIME",
+        "kind": 5,
+        "importPath": "workflow_executor.config",
+        "description": "workflow_executor.config",
+        "peekOfCode": "MAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',\n    'Skill Assessment': 'skill-assessment-function', \n    'Coding Challenge': 'coding-challenge-function',",
+        "detail": "workflow_executor.config",
+        "documentation": {}
+    },
+    {
+        "label": "POLL_INTERVAL",
+        "kind": 5,
+        "importPath": "workflow_executor.config",
+        "description": "workflow_executor.config",
+        "peekOfCode": "POLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',\n    'Skill Assessment': 'skill-assessment-function', \n    'Coding Challenge': 'coding-challenge-function',\n    'Aptitude Challenge': 'aptitude-challenge-function',",
+        "detail": "workflow_executor.config",
+        "documentation": {}
+    },
+    {
+        "label": "JSON_FILE",
+        "kind": 5,
+        "importPath": "workflow_executor.config",
+        "description": "workflow_executor.config",
+        "peekOfCode": "JSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',\n    'Skill Assessment': 'skill-assessment-function', \n    'Coding Challenge': 'coding-challenge-function',\n    'Aptitude Challenge': 'aptitude-challenge-function',\n    'Soft-Skill Screening': 'soft-skill-screening-function',",
+        "detail": "workflow_executor.config",
+        "documentation": {}
+    },
+    {
+        "label": "NODE_LAMBDA_FUNCTIONS",
+        "kind": 5,
+        "importPath": "workflow_executor.config",
+        "description": "workflow_executor.config",
+        "peekOfCode": "NODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',\n    'Skill Assessment': 'skill-assessment-function', \n    'Coding Challenge': 'coding-challenge-function',\n    'Aptitude Challenge': 'aptitude-challenge-function',\n    'Soft-Skill Screening': 'soft-skill-screening-function',\n    'CompleteAssessment': None,  # Pass state\n    'HandleError': None  # Pass state",
+        "detail": "workflow_executor.config",
+        "documentation": {}
+    },
+    {
+        "label": "execute_dynamic_workflow",
+        "kind": 2,
+        "importPath": "workflow_executor.main",
+        "description": "workflow_executor.main",
+        "peekOfCode": "def execute_dynamic_workflow(nodes_json_file: str) -> bool:\n    \"\"\"Execute workflow from WorkflowBuilder node JSON.\"\"\"\n    try:\n        # Step 1: Load nodes JSON\n        print(f\"[DEBUG] Loading WorkflowBuilder JSON: {nodes_json_file}\")\n        with open(nodes_json_file, 'r') as f:\n            nodes_data = json.load(f)\n        print(f\"[DEBUG] Loaded {len(nodes_data.get('nodes', []))} nodes\")\n        # Step 2: Generate Step Function definition\n        generator = DynamicWorkflowGenerator()",
+        "detail": "workflow_executor.main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "workflow_executor.main",
+        "description": "workflow_executor.main",
+        "peekOfCode": "def main():\n    \"\"\"Main entry point.\"\"\"\n    print(f\"{Colors.BOLD}🚀 WORKFLOWBUILDER TO AWS STEP FUNCTIONS{Colors.END}\")\n    print(\"=\"*65)\n    # Parse arguments\n    json_file = JSON_FILE\n    for arg in sys.argv[1:]:\n        if not arg.startswith(\"--\"):\n            json_file = arg\n    print(f\"[DEBUG] WorkflowBuilder JSON file: {json_file}\")",
+        "detail": "workflow_executor.main",
+        "documentation": {}
+    },
+    {
+        "label": "StepFunctionExecutor",
+        "kind": 6,
+        "importPath": "workflow_executor Test.executors.stepfunction_executor",
+        "description": "workflow_executor Test.executors.stepfunction_executor",
+        "peekOfCode": "class StepFunctionExecutor:\n    \"\"\"Execute and monitor AWS Step Functions.\"\"\"\n    def __init__(self, region_name: str = REGION_NAME):\n        print(f\"[DEBUG] Initializing Step Function executor for region: {region_name}\")\n        self.region_name = region_name\n        self.stepfunctions_client = boto3.client('stepfunctions', region_name=region_name)\n        self.iam_client = boto3.client('iam', region_name=region_name)\n        self.lambda_tracer = SimpleLambdaTracer()\n        self.blink_counter = 0\n        self.dynamic_state_mapping = {}",
+        "detail": "workflow_executor Test.executors.stepfunction_executor",
+        "documentation": {}
+    },
+    {
+        "label": "DynamicWorkflowGenerator",
+        "kind": 6,
+        "importPath": "workflow_executor Test.generators.workflow_generator",
+        "description": "workflow_executor Test.generators.workflow_generator",
+        "peekOfCode": "class DynamicWorkflowGenerator:\n    \"\"\"Generate AWS Step Function definition from ANY WorkflowBuilder node.\"\"\"\n    def __init__(self):\n        self.node_lambda_functions = NODE_LAMBDA_FUNCTIONS\n    def generate_workflow_from_nodes(self, nodes_json: Dict[str, Any]) -> Dict[str, Any]:\n        \"\"\"Convert WorkflowBuilder JSON to AWS Step Function definition.\"\"\"\n        print(f\"[DEBUG] Generating workflow from {len(nodes_json.get('nodes', []))} nodes\")\n        workflow_def = WorkflowDefinition.from_dict(nodes_json)\n        if not workflow_def.nodes:\n            raise ValueError(\"No nodes found in the workflow\")",
+        "detail": "workflow_executor Test.generators.workflow_generator",
+        "documentation": {}
+    },
+    {
+        "label": "WorkflowNode",
+        "kind": 6,
+        "importPath": "workflow_executor Test.models.workflow_models",
+        "description": "workflow_executor Test.models.workflow_models",
+        "peekOfCode": "class WorkflowNode:\n    \"\"\"Represents a single workflow node.\"\"\"\n    id: str\n    type: str\n    data: Dict[str, Any]\n    @classmethod\n    def from_dict(cls, data: Dict[str, Any]) -> 'WorkflowNode':\n        return cls(\n            id=data.get('id', ''),\n            type=data.get('type', ''),",
+        "detail": "workflow_executor Test.models.workflow_models",
+        "documentation": {}
+    },
+    {
+        "label": "WorkflowConnection",
+        "kind": 6,
+        "importPath": "workflow_executor Test.models.workflow_models",
+        "description": "workflow_executor Test.models.workflow_models",
+        "peekOfCode": "class WorkflowConnection:\n    \"\"\"Represents a connection between nodes.\"\"\"\n    source: str\n    target: str\n    @classmethod\n    def from_dict(cls, data: Dict[str, Any]) -> 'WorkflowConnection':\n        return cls(\n            source=data.get('source', ''),\n            target=data.get('target', '')\n        )",
+        "detail": "workflow_executor Test.models.workflow_models",
+        "documentation": {}
+    },
+    {
+        "label": "WorkflowDefinition",
+        "kind": 6,
+        "importPath": "workflow_executor Test.models.workflow_models",
+        "description": "workflow_executor Test.models.workflow_models",
+        "peekOfCode": "class WorkflowDefinition:\n    \"\"\"Represents the complete workflow definition.\"\"\"\n    nodes: List[WorkflowNode]\n    connections: List[WorkflowConnection]\n    @classmethod\n    def from_dict(cls, data: Dict[str, Any]) -> 'WorkflowDefinition':\n        nodes = [WorkflowNode.from_dict(node) for node in data.get('nodes', [])]\n        connections = [WorkflowConnection.from_dict(conn) for conn in data.get('connections', [])]\n        return cls(nodes=nodes, connections=connections)",
+        "detail": "workflow_executor Test.models.workflow_models",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleLambdaTracer",
+        "kind": 6,
+        "importPath": "workflow_executor Test.monitors.lambda_tracer",
+        "description": "workflow_executor Test.monitors.lambda_tracer",
+        "peekOfCode": "class SimpleLambdaTracer:\n    \"\"\"Monitor Lambda function execution and logs.\"\"\"\n    def __init__(self):\n        self.logs_client = boto3.client('logs', region_name=REGION_NAME)\n        self.lambda_status = {}\n        self.blink_state = False\n    def get_lambda_logs(self, function_name: str, minutes_back: int = 1) -> List[Dict[str, Any]]:\n        \"\"\"Get recent Lambda logs.\"\"\"\n        log_group = f\"/aws/lambda/{function_name}\"\n        end_time = datetime.now(timezone.utc)",
+        "detail": "workflow_executor Test.monitors.lambda_tracer",
+        "documentation": {}
+    },
+    {
+        "label": "Colors",
+        "kind": 6,
+        "importPath": "workflow_executor Test.utils.colors",
+        "description": "workflow_executor Test.utils.colors",
+        "peekOfCode": "class Colors:\n    GREEN = '\\033[92m'\n    RED = '\\033[91m'\n    YELLOW = '\\033[93m'\n    BLUE = '\\033[94m'\n    WHITE = '\\033[97m'\n    BOLD = '\\033[1m'\n    END = '\\033[0m'\n# Status indicators with colored dots\nSTATUS_INDICATORS = {",
+        "detail": "workflow_executor Test.utils.colors",
+        "documentation": {}
+    },
+    {
+        "label": "STATUS_INDICATORS",
+        "kind": 5,
+        "importPath": "workflow_executor Test.utils.colors",
+        "description": "workflow_executor Test.utils.colors",
+        "peekOfCode": "STATUS_INDICATORS = {\n    'RUNNING': f'{Colors.BLUE}●{Colors.END}',\n    'SUCCEEDED': f'{Colors.GREEN}●{Colors.END}',\n    'FAILED': f'{Colors.RED}●{Colors.END}',\n    'TIMED_OUT': f'{Colors.YELLOW}●{Colors.END}',\n    'ABORTED': f'{Colors.RED}●{Colors.END}'\n}\n# Blinking indicators for running states\nBLINK_INDICATORS = {\n    'ON': f'{Colors.BLUE}●{Colors.END}',",
+        "detail": "workflow_executor Test.utils.colors",
+        "documentation": {}
+    },
+    {
+        "label": "BLINK_INDICATORS",
+        "kind": 5,
+        "importPath": "workflow_executor Test.utils.colors",
+        "description": "workflow_executor Test.utils.colors",
+        "peekOfCode": "BLINK_INDICATORS = {\n    'ON': f'{Colors.BLUE}●{Colors.END}',\n    'OFF': f'{Colors.WHITE}○{Colors.END}'\n}\n# Node type indicators\nSTATE_INDICATORS = {\n    'Trigger': '🚀',\n    'trigger': '🚀',\n    'Screening AI Call': '📞',\n    'ScreeningAICall': '📞',",
+        "detail": "workflow_executor Test.utils.colors",
+        "documentation": {}
+    },
+    {
+        "label": "STATE_INDICATORS",
+        "kind": 5,
+        "importPath": "workflow_executor Test.utils.colors",
+        "description": "workflow_executor Test.utils.colors",
+        "peekOfCode": "STATE_INDICATORS = {\n    'Trigger': '🚀',\n    'trigger': '🚀',\n    'Screening AI Call': '📞',\n    'ScreeningAICall': '📞',\n    'Skill Assessment': '📋',\n    'SkillAssessment': '📋',\n    'Coding Challenge': '💻',\n    'CodingChallenge': '💻',\n    'Aptitude Challenge': '🧠',",
+        "detail": "workflow_executor Test.utils.colors",
+        "documentation": {}
+    },
+    {
+        "label": "create_input_data",
+        "kind": 2,
+        "importPath": "workflow_executor Test.utils.helpers",
+        "description": "workflow_executor Test.utils.helpers",
+        "peekOfCode": "def create_input_data() -> Dict[str, Any]:\n    \"\"\"Create sample input data with all required fields.\"\"\"\n    return {\n        \"requestId\": str(uuid.uuid4()),\n        \"timestamp\": datetime.now().isoformat(),\n        \"candidateId\": \"candidate-123\",\n        \"assessmentType\": \"full\",\n        \"metadata\": {\n            \"source\": \"recruitment-portal\",\n            \"priority\": \"normal\"",
+        "detail": "workflow_executor Test.utils.helpers",
+        "documentation": {}
+    },
+    {
+        "label": "print_results",
+        "kind": 2,
+        "importPath": "workflow_executor Test.utils.helpers",
+        "description": "workflow_executor Test.utils.helpers",
+        "peekOfCode": "def print_results(result: Dict[str, Any]):\n    \"\"\"Print execution results.\"\"\"\n    print(f\"\\n{Colors.BOLD}📊 EXECUTION RESULTS{Colors.END}\")\n    print(\"=\"*50)\n    status_dot = STATUS_INDICATORS.get(result['status'], f'{Colors.WHITE}●{Colors.END}')\n    print(f\"{status_dot} Status: {result['status']}\")\n    print(f\"🕐 Duration: {result['startDate']} → {result.get('stopDate', 'N/A')}\")\n    if result['status'] == 'SUCCEEDED':\n        print(f\"\\n{Colors.GREEN}●{Colors.END} Output:\")\n        print(json.dumps(result.get('output', {}), indent=2))",
+        "detail": "workflow_executor Test.utils.helpers",
+        "documentation": {}
+    },
+    {
+        "label": "print_history",
+        "kind": 2,
+        "importPath": "workflow_executor Test.utils.helpers",
+        "description": "workflow_executor Test.utils.helpers",
+        "peekOfCode": "def print_history(events: list, num_events: int = 10):\n    \"\"\"Print execution history.\"\"\"\n    print(f\"\\n{Colors.BOLD}📜 EXECUTION HISTORY{Colors.END}\")\n    print(\"=\"*50)\n    for event in events[-num_events:]:\n        timestamp = event['timestamp'].strftime(\"%H:%M:%S\")\n        event_type = event['type']\n        # Simple colored dots\n        if 'Succeeded' in event_type:\n            dot = f\"{Colors.GREEN}●{Colors.END}\"",
+        "detail": "workflow_executor Test.utils.helpers",
+        "documentation": {}
+    },
+    {
+        "label": "REGION_NAME",
+        "kind": 5,
+        "importPath": "workflow_executor Test.config",
+        "description": "workflow_executor Test.config",
+        "peekOfCode": "REGION_NAME = 'ap-south-1'\nSTATE_MACHINE_NAME = \"assessment-workflow\"\nROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\n# Execution Settings\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state",
+        "detail": "workflow_executor Test.config",
+        "documentation": {}
+    },
+    {
+        "label": "STATE_MACHINE_NAME",
+        "kind": 5,
+        "importPath": "workflow_executor Test.config",
+        "description": "workflow_executor Test.config",
+        "peekOfCode": "STATE_MACHINE_NAME = \"assessment-workflow\"\nROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\n# Execution Settings\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state",
+        "detail": "workflow_executor Test.config",
+        "documentation": {}
+    },
+    {
+        "label": "ROLE_ARN",
+        "kind": 5,
+        "importPath": "workflow_executor Test.config",
+        "description": "workflow_executor Test.config",
+        "peekOfCode": "ROLE_ARN = \"arn:aws:iam::590183714585:role/StepFunctionExecutionRole\"\n# Execution Settings\nMAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',",
+        "detail": "workflow_executor Test.config",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_WAIT_TIME",
+        "kind": 5,
+        "importPath": "workflow_executor Test.config",
+        "description": "workflow_executor Test.config",
+        "peekOfCode": "MAX_WAIT_TIME = 600\nPOLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',\n    'Skill Assessment': 'skill-assessment-function', \n    'Coding Challenge': 'coding-challenge-function',",
+        "detail": "workflow_executor Test.config",
+        "documentation": {}
+    },
+    {
+        "label": "POLL_INTERVAL",
+        "kind": 5,
+        "importPath": "workflow_executor Test.config",
+        "description": "workflow_executor Test.config",
+        "peekOfCode": "POLL_INTERVAL = 2\nJSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',\n    'Skill Assessment': 'skill-assessment-function', \n    'Coding Challenge': 'coding-challenge-function',\n    'Aptitude Challenge': 'aptitude-challenge-function',",
+        "detail": "workflow_executor Test.config",
+        "documentation": {}
+    },
+    {
+        "label": "JSON_FILE",
+        "kind": 5,
+        "importPath": "workflow_executor Test.config",
+        "description": "workflow_executor Test.config",
+        "peekOfCode": "JSON_FILE = \"ayush2.json\"\n# Lambda Function Mappings\nNODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',\n    'Skill Assessment': 'skill-assessment-function', \n    'Coding Challenge': 'coding-challenge-function',\n    'Aptitude Challenge': 'aptitude-challenge-function',\n    'Soft-Skill Screening': 'soft-skill-screening-function',",
+        "detail": "workflow_executor Test.config",
+        "documentation": {}
+    },
+    {
+        "label": "NODE_LAMBDA_FUNCTIONS",
+        "kind": 5,
+        "importPath": "workflow_executor Test.config",
+        "description": "workflow_executor Test.config",
+        "peekOfCode": "NODE_LAMBDA_FUNCTIONS = {\n    'Trigger': None,  # Pass state\n    'trigger': None,  # Pass state\n    'Screening AI Call': 'screening-ai-call-function',\n    'Skill Assessment': 'skill-assessment-function', \n    'Coding Challenge': 'coding-challenge-function',\n    'Aptitude Challenge': 'aptitude-challenge-function',\n    'Soft-Skill Screening': 'soft-skill-screening-function',\n    'CompleteAssessment': None,  # Pass state\n    'HandleError': None  # Pass state",
+        "detail": "workflow_executor Test.config",
+        "documentation": {}
+    },
+    {
+        "label": "execute_dynamic_workflow",
+        "kind": 2,
+        "importPath": "workflow_executor Test.main",
+        "description": "workflow_executor Test.main",
+        "peekOfCode": "def execute_dynamic_workflow(nodes_json_file: str) -> bool:\n    \"\"\"Execute workflow from WorkflowBuilder node JSON.\"\"\"\n    try:\n        # Step 1: Load nodes JSON\n        print(f\"[DEBUG] Loading WorkflowBuilder JSON: {nodes_json_file}\")\n        with open(nodes_json_file, 'r') as f:\n            nodes_data = json.load(f)\n        print(f\"[DEBUG] Loaded {len(nodes_data.get('nodes', []))} nodes\")\n        # Step 2: Generate Step Function definition\n        generator = DynamicWorkflowGenerator()",
+        "detail": "workflow_executor Test.main",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "workflow_executor Test.main",
+        "description": "workflow_executor Test.main",
+        "peekOfCode": "def main():\n    \"\"\"Main entry point.\"\"\"\n    print(f\"{Colors.BOLD}🚀 WORKFLOWBUILDER TO AWS STEP FUNCTIONS{Colors.END}\")\n    print(\"=\"*65)\n    # Parse arguments\n    json_file = JSON_FILE\n    for arg in sys.argv[1:]:\n        if not arg.startswith(\"--\"):\n            json_file = arg\n    print(f\"[DEBUG] WorkflowBuilder JSON file: {json_file}\")",
+        "detail": "workflow_executor Test.main",
+        "documentation": {}
+    }
+]

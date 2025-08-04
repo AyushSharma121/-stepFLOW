@@ -1,0 +1,119 @@
+{
+  "nodes": [
+    {
+      "id": "start-1",
+      "type": "trigger",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "data": {
+        "label": "Trigger",
+        "description": "Request Started",
+        "configuration": {}
+      },
+      "status": "idle"
+    },
+    {
+      "id": "Screening AI Call-1753958023817",
+      "type": "Screening AI Call",
+      "position": {
+        "x": 471,
+        "y": 124
+      },
+      "data": {
+        "label": "Screening AI Call Node",
+        "description": "New Screening AI Call node"
+      },
+      "status": "idle"
+    },
+    {
+      "id": "Skill Assessment-1753958025074",
+      "type": "Skill Assessment",
+      "position": {
+        "x": 838,
+        "y": 96
+      },
+      "data": {
+        "label": "Skill Assessment Node",
+        "description": "New Skill Assessment node"
+      },
+      "status": "idle"
+    },
+    {
+      "id": "Coding Challenge-1753958039256",
+      "type": "Coding Challenge",
+      "position": {
+        "x": 1035,
+        "y": 286
+      },
+      "data": {
+        "label": "Coding Challenge Node",
+        "description": "New Coding Challenge node"
+      },
+      "status": "idle"
+    },
+    {
+      "id": "Aptitude Challenge-1753958045999",
+      "type": "Aptitude Challenge",
+      "position": {
+        "x": 297,
+        "y": 479
+      },
+      "data": {
+        "label": "Aptitude Challenge Node",
+        "description": "New Aptitude Challenge node"
+      },
+      "status": "idle"
+    },
+    {
+      "id": "Soft-Skill Screening-1753958051479",
+      "type": "Soft-Skill Screening",
+      "position": {
+        "x": 770,
+        "y": 578
+      },
+      "data": {
+        "label": "Soft-Skill Screening Node",
+        "description": "New Soft-Skill Screening node"
+      },
+      "status": "idle"
+    }
+  ],
+  "connections": [
+    {
+      "id": "start-1-action-1",
+      "source": "start-1",
+      "target": "action-1"
+    },
+    {
+      "id": "start-1-Screening AI Call-1753958023817-1753958028038",
+      "source": "start-1",
+      "target": "Screening AI Call-1753958023817"
+    },
+    {
+      "id": "Screening AI Call-1753958023817-Skill Assessment-1753958025074-1753958032483",
+      "source": "Screening AI Call-1753958023817",
+      "target": "Skill Assessment-1753958025074"
+    },
+    {
+      "id": "Skill Assessment-1753958025074-Coding Challenge-1753958039256-1753958042996",
+      "source": "Skill Assessment-1753958025074",
+      "target": "Coding Challenge-1753958039256"
+    },
+    {
+      "id": "Coding Challenge-1753958039256-Aptitude Challenge-1753958045999-1753958049803",
+      "source": "Coding Challenge-1753958039256",
+      "target": "Aptitude Challenge-1753958045999"
+    },
+    {
+      "id": "Aptitude Challenge-1753958045999-Soft-Skill Screening-1753958051479-1753958054696",
+      "source": "Aptitude Challenge-1753958045999",
+      "target": "Soft-Skill Screening-1753958051479"
+    }
+  ],
+  "metadata": {
+    "exportedAt": "2025-07-31T10:34:17.746Z",
+    "version": "1.0.0"
+  }
+}

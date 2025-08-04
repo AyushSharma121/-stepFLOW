@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "id": "start-1",
+      "type": "trigger",
+      "position": {
+        "x": 100,
+        "y": 100
+      },
+      "data": {
+        "label": "Trigger",
+        "description": "Request Started",
+        "configuration": {}
+      },
+      "status": "idle"
+    },
+    {
+      "id": "Skill Assessment-1753960742893",
+      "type": "Skill Assessment",
+      "position": {
+        "x": 459,
+        "y": 283
+      },
+      "data": {
+        "label": "Skill Assessment Node",
+        "description": "New Skill Assessment node"
+      },
+      "status": "idle"
+    },
+    {
+      "id": "Aptitude Challenge-1753960744585",
+      "type": "Aptitude Challenge",
+      "position": {
+        "x": 1101,
+        "y": 178
+      },
+      "data": {
+        "label": "Aptitude Challenge Node",
+        "description": "New Aptitude Challenge node"
+      },
+      "status": "idle"
+    }
+  ],
+  "connections": [
+    {
+      "id": "start-1-action-1",
+      "source": "start-1",
+      "target": "action-1"
+    },
+    {
+      "id": "start-1-Skill Assessment-1753960742893-1753960748062",
+      "source": "start-1",
+      "target": "Skill Assessment-1753960742893"
+    },
+    {
+      "id": "Skill Assessment-1753960742893-Aptitude Challenge-1753960744585-1753960752096",
+      "source": "Skill Assessment-1753960742893",
+      "target": "Aptitude Challenge-1753960744585"
+    }
+  ],
+  "metadata": {
+    "exportedAt": "2025-07-31T11:19:13.736Z",
+    "version": "1.0.0"
+  }
+}

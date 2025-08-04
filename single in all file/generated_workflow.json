@@ -1,0 +1,114 @@
+{
+  "Comment": "WorkflowBuilder generated workflow - 2025-07-31T17:25:50.731529",
+  "StartAt": "trigger",
+  "States": {
+    "trigger": {
+      "Type": "Pass",
+      "Comment": "Request Started",
+      "Parameters": {
+        "requestId.$": "$.requestId",
+        "timestamp.$": "$.timestamp",
+        "candidateId.$": "$.candidateId",
+        "assessmentType.$": "$.assessmentType",
+        "metadata.$": "$.metadata",
+        "triggerInfo": {
+          "nodeType": "trigger",
+          "status": "started",
+          "triggeredAt.$": "$$.State.EnteredTime"
+        }
+      },
+      "Next": "SkillAssessment"
+    },
+    "SkillAssessment": {
+      "Type": "Task",
+      "Comment": "New Skill Assessment node",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {
+        "FunctionName": "skill-assessment-function",
+        "Payload": {
+          "requestId.$": "$.requestId",
+          "timestamp.$": "$.timestamp",
+          "candidateId.$": "$.candidateId",
+          "assessmentType.$": "$.assessmentType",
+          "metadata.$": "$.metadata",
+          "nodeType": "Skill Assessment",
+          "input.$": "$"
+        }
+      },
+      "ResultPath": "$.SkillAssessment_result",
+      "TimeoutSeconds": 300,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "Lambda.ServiceException",
+            "Lambda.AWSLambdaException"
+          ],
+          "IntervalSeconds": 2,
+          "MaxAttempts": 3,
+          "BackoffRate": 2.0
+        }
+      ],
+      "Catch": [
+        {
+          "ErrorEquals": [
+            "States.ALL"
+          ],
+          "Next": "HandleError",
+          "ResultPath": "$.error"
+        }
+      ],
+      "Next": "AptitudeChallenge"
+    },
+    "AptitudeChallenge": {
+      "Type": "Task",
+      "Comment": "New Aptitude Challenge node",
+      "Resource": "arn:aws:states:::lambda:invoke",
+      "Parameters": {
+        "FunctionName": "aptitude-challenge-function",
+        "Payload": {
+          "requestId.$": "$.requestId",
+          "timestamp.$": "$.timestamp",
+          "candidateId.$": "$.candidateId",
+          "assessmentType.$": "$.assessmentType",
+          "metadata.$": "$.metadata",
+          "nodeType": "Aptitude Challenge",
+          "input.$": "$"
+        }
+      },
+      "ResultPath": "$.AptitudeChallenge_result",
+      "TimeoutSeconds": 300,
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "Lambda.ServiceException",
+            "Lambda.AWSLambdaException"
+          ],
+          "IntervalSeconds": 2,
+          "MaxAttempts": 3,
+          "BackoffRate": 2.0
+        }
+      ],
+      "Catch": [
+        {
+          "ErrorEquals": [
+            "States.ALL"
+          ],
+          "Next": "HandleError",
+          "ResultPath": "$.error"
+        }
+      ],
+      "End": true
+    },
+    "HandleError": {
+      "Type": "Pass",
+      "Comment": "Error handling state - captures all error information",
+      "Parameters": {
+        "status": "failed",
+        "error.$": "$.error",
+        "failedAt.$": "$$.State.EnteredTime",
+        "originalInput.$": "$"
+      },
+      "End": true
+    }
+  }
+}
